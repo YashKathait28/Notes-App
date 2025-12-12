@@ -1,12 +1,67 @@
-# React + Vite
+📝 Notes App (React + Tailwind v4)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clean and simple Notes App built using React, Tailwind CSS v4, and Vite.
+You can add notes, delete notes, and view them instantly — all stored in React state.
 
-Currently, two official plugins are available:
+🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+➕ Add new notes with title & details
 
-## Expanding the ESLint configuration
+🗑️ Delete notes instantly
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🎨 Clean UI with Tailwind CSS v4
+
+⚡ Super fast Vite development setup
+
+📦 Fully responsive layout
+
+🛠️ Tech Stack
+
+React JS
+
+Tailwind CSS v4 (latest)
+
+Vite
+
+JavaScript (ES6+)
+
+📂 Project Structure
+src/
+ ├── App.jsx
+ ├── index.css
+ └── main.jsx
+
+📸 Preview
+(image.png)
+
+⚙️ Setup Instructions
+1️⃣ Install dependencies
+npm install
+
+2️⃣ Start development server
+npm run dev
+
+🎯 How It Works
+
+Notes are stored using React’s useState hook.
+
+Each note is rendered dynamically with .map().
+
+Delete uses splice() to remove a note based on index.
+
+Tailwind handles all styling for fast UI development.
+
+🔮 Future Improvements
+
+Edit notes
+
+LocalStorage save
+
+Light/Dark theme
+
+Categories / tags
+
+⭐ Show Your Support
+
+If you like this project — star the repo ⭐
+Every star motivates more open-source work!
